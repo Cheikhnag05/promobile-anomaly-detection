@@ -57,7 +57,7 @@ export default function Overview() {
 
   return (
     <div>
-      <PageHeader title="Vue Générale" subtitle="Tableau de bord exécutif · Réseau Sénégal 2024" />
+      <PageHeader title="Vue Générale" subtitle="Tableau de bord exécutif · Données simulées 2024" />
 
       <div className="p-8 space-y-8">
         {/* KPI Cards */}
