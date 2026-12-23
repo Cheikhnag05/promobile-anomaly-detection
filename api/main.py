@@ -21,11 +21,11 @@ DATA_DIR  = os.path.join(BASE_DIR, "data", "processed")
 RAW_DIR   = os.path.join(BASE_DIR, "data", "raw")
 
 app = FastAPI(
-    title="Promobile Network Anomaly Detection API",
+    title="Network Anomaly Detection API",
     description=(
         "Real-time telecom KPI anomaly detection powered by Isolation Forest "
-        "& Random Forest. Built on 8M rows of Senegalese network data. "
-        "Inspired by Promobile operations, Dakar 2025."
+        "& Random Forest. Trained on simulated data only. "
+        "Personal project, no employer data."
     ),
     version="1.0.0",
 )
@@ -206,7 +206,7 @@ RECOMMENDATIONS = {
 @app.get("/", tags=["General"])
 def root():
     return {
-        "message": "Promobile Anomaly Detection API",
+        "message": "Network Anomaly Detection API",
         "docs":    "/docs",
         "health":  "/health",
     }

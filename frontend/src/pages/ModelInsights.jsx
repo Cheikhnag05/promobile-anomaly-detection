@@ -112,7 +112,7 @@ export default function ModelInsights() {
               icon: '🌲',
               color: 'border-brand-blue/30 bg-brand-blue/5',
               badge: 'text-brand-blue bg-brand-blue/10',
-              status: 'Production',
+              status: 'Principal',
               metrics: [
                 ['Arbres', '200'],
                 ['Précision', '99.51%'],

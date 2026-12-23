@@ -10,7 +10,7 @@ const STACK = [
 ]
 
 const METRICS = [
-  { val: '8 000 000', label: 'Enregistrements KPI', icon: Database, color: 'text-brand-blue' },
+  { val: '8 000 000', label: 'Enregistrements simulés', icon: Database, color: 'text-brand-blue' },
   { val: '97.85%', label: 'F1 Score Random Forest', icon: Cpu, color: 'text-brand-green' },
   { val: '50', label: 'Tours au Sénégal', icon: Globe, color: 'text-brand-amber' },
   { val: '56/56', label: 'Tests passés', icon: Code2, color: 'text-brand-orange' },
@@ -29,12 +29,12 @@ export default function About() {
               📡
             </div>
             <div>
-              <h2 className="text-white font-bold text-lg mb-1">Promobile — Network Anomaly Detection</h2>
+              <h2 className="text-white font-bold text-lg mb-1">Network Anomaly Detection</h2>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Système end-to-end de détection d'anomalies réseau télécom, inspiré d'une expérience réelle
-                chez <strong className="text-brand-blue">Promobile, Dakar, Sénégal</strong>. Traite 8 millions
-                d'enregistrements KPI de 50 tours et prédit les anomalies en temps réel avec un modèle
-                Random Forest atteignant 97.85% de F1 Score.
+                Système end-to-end de détection d'anomalies réseau télécom. Projet personnel sur
+                <strong className="text-brand-blue"> données entièrement simulées</strong> : 8 millions
+                d'enregistrements KPI pour 50 tours fictives, sans aucune donnée d'employeur. Prédit les anomalies avec un modèle
+                Random Forest atteignant 97.85% de F1 Score sur ces données simulées.
               </p>
               <div className="flex gap-3 mt-3">
                 <a href="https://github.com/Cheikhnag05/promobile-anomaly-detection" target="_blank"

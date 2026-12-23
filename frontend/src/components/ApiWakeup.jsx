@@ -26,7 +26,7 @@ export default function ApiWakeup({ children }) {
           <Radio className="w-6 h-6 text-brand-blue" />
         </div>
         <div>
-          <div className="text-white font-bold text-lg">Promobile</div>
+          <div className="text-white font-bold text-lg">Network Monitor</div>
           <div className="text-slate-400 text-sm">Anomaly Detection</div>
         </div>
       </div>

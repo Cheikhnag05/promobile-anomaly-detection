@@ -19,7 +19,7 @@ export default function Sidebar({ current, onChange }) {
             <Radio className="w-5 h-5 text-brand-blue" />
           </div>
           <div>
-            <div className="text-white font-bold text-sm leading-tight">Promobile</div>
+            <div className="text-white font-bold text-sm leading-tight">Network Monitor</div>
             <div className="text-slate-400 text-xs">Anomaly Detection</div>
           </div>
         </div>
@@ -59,7 +59,7 @@ export default function Sidebar({ current, onChange }) {
       <div className="px-4 py-4 border-t border-dark-600">
         <div className="text-xs text-slate-500 leading-relaxed">
           <div className="font-medium text-slate-400 mb-1">Sénégal · 50 tours</div>
-          <div>8 000 000 enregistrements</div>
+          <div>8 000 000 lignes simulées</div>
           <div>RF F1 Score: <span className="text-brand-green font-semibold">97.85%</span></div>
         </div>
       </div>

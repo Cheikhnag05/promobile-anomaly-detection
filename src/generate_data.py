@@ -2,7 +2,7 @@
 generate_data.py
 Simulates 8M rows of daily telecom KPI data for 50 cell towers
 across Senegal. Injects realistic anomalies at known timestamps.
-Inspired by Promobile network operations data (Dakar, 2025).
+All values are simulated. No employer data is used.
 """
 
 import numpy as np
@@ -139,7 +139,7 @@ def generate_tower_kpis(tower_id, tower_type, n_rows=ROWS_PER_TOWER):
 
 def main():
     print("="*60)
-    print("Promobile KPI Data Generator")
+    print("KPI Data Generator")
     print(f"Generating {N_TOWERS*ROWS_PER_TOWER:,} rows across {N_TOWERS} towers...")
     print("="*60)
 

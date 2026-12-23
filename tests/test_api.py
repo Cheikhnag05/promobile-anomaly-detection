@@ -1,6 +1,6 @@
 """
 tests/test_api.py
-Full test suite for the Promobile Anomaly Detection API.
+Full test suite for the Network Anomaly Detection API.
 Covers: health, prediction, anomaly retrieval, stats, edge cases.
 """
 
@@ -281,6 +281,10 @@ class TestStats:
 # ══════════════════════════════════════════════════════════════════════════════
 # 5. DATA INTEGRITY
 # ══════════════════════════════════════════════════════════════════════════════
+HAS_DATA = os.path.exists(os.path.join(os.path.dirname(__file__), "..", "data", "raw", "kpi_data.parquet"))
+
+
+@pytest.mark.skipif(not HAS_DATA, reason="run src/generate_data.py and src/train_model.py first")
 class TestDataIntegrity:
     def test_dataset_exists(self):
         base = os.path.join(os.path.dirname(__file__), "..")

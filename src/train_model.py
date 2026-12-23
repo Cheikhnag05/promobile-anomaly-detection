@@ -1,6 +1,6 @@
 """
 train_model.py
-Trains Isolation Forest anomaly detection model on Promobile KPI data.
+Trains Isolation Forest anomaly detection model on simulated KPI data.
 Saves model, scaler, evaluation report, and anomaly results CSV.
 """
 
@@ -158,7 +158,7 @@ def evaluate(y_true, y_pred_if, y_pred_rf, y_proba_rf, feat_cols, clf):
 
 def main():
     print("="*60)
-    print("Promobile Anomaly Detection — Model Training")
+    print("Anomaly Detection — Model Training")
     print("="*60)
 
     X, y, meta, feat_cols = load_and_prepare(sample_per_tower=8000)

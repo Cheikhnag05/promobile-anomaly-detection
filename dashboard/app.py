@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 
 # ── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Promobile NOC Dashboard",
+    page_title="Network Monitor (simulated)",
     page_icon="📡",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -94,7 +94,7 @@ def load_feature_importance():
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.markdown('<div class="sidebar-title">📡 Promobile NOC</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-title">📡 Network Monitor</div>', unsafe_allow_html=True)
     st.caption("Network Operations Center — Dakar, Senegal")
     st.divider()
 
@@ -121,7 +121,7 @@ with st.sidebar:
 # PAGE 1 — EXECUTIVE OVERVIEW
 # ══════════════════════════════════════════════════════════════════════════════
 if page == "🏠 Executive Overview":
-    st.title("📡 Promobile Network Operations Center")
+    st.title("📡 Network Operations Center (simulated data)")
     st.caption("Real-time anomaly detection across 50 cell towers — Senegal · Jan–Dec 2024")
     st.divider()
 
@@ -565,11 +565,9 @@ elif page == "🧠 Model Insights":
     st.divider()
     with st.expander("About this project"):
         st.markdown("""
-**Promobile Network Anomaly Detection System**
+**Network Anomaly Detection System**
 
-Built as a portfolio project inspired by real-world experience at **Promobile, Dakar** (2025),
-where I designed SQL pipelines processing 8M+ rows/day and Python anomaly detection scripts
-that reduced network resolution time by 30%.
+Personal portfolio project. All data is simulated and no employer data is used.
 
 **Dataset:** 8,000,000 rows · 50 cell towers · 8 KPI metrics · Jan–Dec 2024 (simulated)
 
